@@ -14,5 +14,5 @@ When both requirements are installed, proceed to the instructions.
 
 **Install Command**
 ```ps
-powershell -Command "Start-Process cmd -Verb RunAs -ArgumentList cd, "$PWD", `&`&, git, clone, https://github.com/OcuTweaks/OcuTweaks.git", `&`&, cd, OcuTweaks, `&`&, npm, i, `&`&, npm, run, inject, `&`&, pause"
+powershell -Command "Start-Process cmd -Verb RunAs -ArgumentList cd, "$PWD", `&`&, git, clone, https://github.com/OcuTweaks/OcuTweaks.git", `&`&, cd, OcuTweaks, `&`&, npm, i, `&`&, npm, run, inject"
 ```
